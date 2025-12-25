@@ -1,0 +1,38 @@
+1 задание 
+while True:
+    user_input = input("Число:")
+    if user_input.isdigit():
+        x = int(user_input)
+        result = " ".join(str(i) for i in range(x + 1))
+        print(result)
+        break
+    else:
+        print(f"{user_input} - не число. Повторите ввод.")
+
+
+2 задание 
+any_list = [4, 3.2, 16, 9, 13.5, 67]
+print("Входные данные")
+for index, value in enumerate(any_list):
+    try:
+        result = value / index
+        print(f"{value} / {index}")
+    except  ZeroDivisionError:
+        print(f"Деление на 0! Элемент: {value}")
+      
+3 задание
+
+numbers_list = []
+
+numbers_added_count = 0 
+print("Введите числа ( всего 5 чисел будет добавлено в список):")
+while numbers_added_count < 5:
+    user_input = input(">>>")
+    try:
+        number = int(user_input)
+        numbers_list.append(number)
+        numbers_added_count += 1
+    except ValueError:
+        print("Это не число. Пожалуйста, введите число.")
+        print("\nПример Выходных данных:")
+        print(f">>> Числа в списке: {numbers_list}")
